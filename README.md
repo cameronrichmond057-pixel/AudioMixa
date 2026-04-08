@@ -1,0 +1,1 @@
+A fun python script that lets your hands control the pitch and speed of a song/or any audio. Feel free to use the github and put in any audio you want to play around with it. The code was made pretty fast so feel free to make any good changes.
