@@ -11,8 +11,7 @@ import numpy as np
 MODEL_PATH = "hand_landmarker.task"
 MODEL_URL = (
     "https://storage.googleapis.com/mediapipe-models/hand_landmarker/"
-    "hand_landmarker/float16/1/hand_landmarker.task"
-)
+    "hand_landmarker/float16/1/hand_landmarker.task")
 CAMERA_INDEX = 1
 AUDIO_FILE = "freesound_community-random-beep-76811 (1).mp3"
 
